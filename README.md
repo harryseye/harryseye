@@ -1,12 +1,14 @@
 <div align="center">
  
-<img width="600" height="300" alt="Untitled306_20260731035642" src="https://github.com/user-attachments/assets/6656834d-361a-44b1-8a1b-4d52ad91933d" />
+<img width="698" height="357" alt="Untitled58_20260821142507" src="https://github.com/user-attachments/assets/cad8d6a4-93b5-412c-b112-fe9739697490" />
 
 </div>
 
 <div align="center">
  
-<img width="2048" height="20" alt="tumblr_af7772fd12a3a8cf7da7e1b05cd5c47e_9bad26bc_2048" src="https://github.com/user-attachments/assets/7df13931-a3e5-4042-8b72-f68b4a92e22a" />
+<img width="2048" height="209" alt="tumblr_eb27ddb965e1eef5f57fbdf185cc4180_2ed97d16_2048" src="https://github.com/user-attachments/assets/1a939a73-57dc-40cf-bafb-e62f2400fcf4" />
+
+
 
 
 <p>
@@ -24,14 +26,18 @@
 
 <div align="center">
  
-<img width="2048" height="20" alt="tumblr_f7f8a46c4cbc00fede136073bbe8eedc_69ed5bbc_2048" src="https://github.com/user-attachments/assets/2d314450-c682-4f05-bf4d-393bec79e4a3" />
+<img width="2048" height="174" alt="tumblr_607b2449405cdfd78295d5990c6b6ebd_6009ed6c_2048" src="https://github.com/user-attachments/assets/b93ff886-40f1-41e1-a771-7574004ee6b0" />
+
 
 <div align="center">
-<img width="400" height="500" alt="Untitled52_20260731060417" src="https://github.com/user-attachments/assets/4c4a6036-3a72-42bb-b6d0-136791641d03" />
+
+<img width="300" height="300" alt="Untitled59_20260821142944" src="https://github.com/user-attachments/assets/fb55fc9b-fd1a-4507-8399-0b606cbde8a6" />
+
 
 <div align="center">
  
-<img width="2048" height="20" alt="tumblr_af7772fd12a3a8cf7da7e1b05cd5c47e_9bad26bc_2048" src="https://github.com/user-attachments/assets/7df13931-a3e5-4042-8b72-f68b4a92e22a" />
+<img width="1104" height="200" alt="tumblr_e0f9e47704119d4435e9a8678f8bfda7_3ec5bed0_2048" src="https://github.com/user-attachments/assets/373b716a-8b22-4562-bbe3-ff330d734362" />
+
 
 <p align="left">
 iㅤamㅤaㅤveryㅤaggressiveㅤpersonㅤ,
