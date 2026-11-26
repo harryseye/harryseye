@@ -1,52 +1,19 @@
 <div align="center">
  
-<img width="698" height="357" alt="Untitled58_20260821142507" src="https://github.com/user-attachments/assets/cad8d6a4-93b5-412c-b112-fe9739697490" />
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31tleqegpb4lhcogzq6e3rwkleiq&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=e0bdcc&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 </div>
 
+
+
+
 <div align="center">
  
-<img width="2048" height="209" alt="tumblr_eb27ddb965e1eef5f57fbdf185cc4180_2ed97d16_2048" src="https://github.com/user-attachments/assets/1a939a73-57dc-40cf-bafb-e62f2400fcf4" />
+<img width="1500" height="1100" alt="e3095a5d2bf52aa19771fdafa84f941b" src="https://github.com/user-attachments/assets/7bb3e0c4-c5fe-4d6b-b150-c4c69fa47684" />
 
+</div>
 
-
-
-<p>
 
 <p align="center">
- 
-　　꒰ㅤㅤㅤⳊ᧙ㅤㅤㅤgrabㅤtheseㅤlavenderㅤthorns`ㅤㅤ ˖   
-</p>
-<p align="center">
-　　⋮  ⌗ㅤㅤandㅤshoveㅤtheseㅤintoㅤmyㅤwristㅤㅤ‧  ˚   
-</p>
-<p align="center">
-ㅤㅤㅤ𓎟𓎟ㅤㅤㅤmaybeㅤi'llㅤfeelㅤsomethingㅤdifferentㅤ. ⸝⸝ㅤ      ˎˊ˗
-</p>
-
-<div align="center">
- 
-<img width="2048" height="174" alt="tumblr_607b2449405cdfd78295d5990c6b6ebd_6009ed6c_2048" src="https://github.com/user-attachments/assets/b93ff886-40f1-41e1-a771-7574004ee6b0" />
-
-
-<div align="center">
-
-<img width="300" height="300" alt="Untitled59_20260821142944" src="https://github.com/user-attachments/assets/fb55fc9b-fd1a-4507-8399-0b606cbde8a6" />
-
-
-<div align="center">
- 
-<img width="1104" height="200" alt="tumblr_e0f9e47704119d4435e9a8678f8bfda7_3ec5bed0_2048" src="https://github.com/user-attachments/assets/373b716a-8b22-4562-bbe3-ff330d734362" />
-
-
-<p align="left">
-iㅤamㅤaㅤveryㅤaggressiveㅤpersonㅤ,
-</p>
-<p>
-<p align+"left">
-iㅤdoㅤnotㅤlikeㅤmyㅤpastㅤbeingㅤtalkedㅤabout.
-</p>
-
-<p align="left">
-especiallyㅤwhenㅤiㅤactivelyㅤtryㅤtoㅤchangeㅤforㅤtheㅤbetter
+  me nd gang
 </p>
